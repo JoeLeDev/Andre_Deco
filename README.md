@@ -137,10 +137,6 @@ npm run dev
 npm run build && npm start
 ```
 
-Votre site sera accessible sur **http://localhost:3000** 🌸
+Votre site sera accessible sur **https://andre-deco.vercel.app/** 🌸
 
 ---
-
-**Créé avec ❤️ pour embellir vos moments précieux**
-
-# Andr-D-co
