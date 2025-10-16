@@ -26,8 +26,8 @@ export default function Home() {
         <Services />
         <About />
         <Testimonials />
-        <Pricing />
         <Gallery />
+        <Pricing />
         <FAQ />
         <CTAButtons />
         <Contact />

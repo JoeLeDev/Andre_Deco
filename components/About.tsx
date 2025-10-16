@@ -4,7 +4,11 @@ export default function About() {
   return (
     <section className="py-20 bg-white relative overflow-hidden">
       <div className="floral-decoration"></div>
-      
+      <div className="text-center mb-12">
+              <h2 className="section-title text-center text-5xl font-bold mb-4">
+                🌸 À Propos d'André 🌸
+              </h2>
+          </div>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           {/* Image et contenu */}
@@ -23,11 +27,9 @@ export default function About() {
           </div>
           
           {/* Contenu textuel */}
+      
           <div className="space-y-6">
             <div>
-              <h2 className="section-title text-5xl font-bold mb-4">
-                🌸 À Propos d'André 🌸
-              </h2>
               <p className="text-xl text-gray-600 mb-6">
                 Passionné par l'art floral et la décoration d'événements depuis plus de 15 ans
               </p>
@@ -79,28 +81,6 @@ export default function About() {
               </div>
             </div>
             
-            {/* Certifications */}
-            <div className="mt-8 p-6 bg-gradient-to-r from-navy-blue to-rose-red rounded-xl text-white">
-              <h3 className="text-2xl font-bold mb-4">🏆 Certifications & Reconnaissance</h3>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                <div className="flex items-center">
-                  <span className="mr-3">🥇</span>
-                  <span>Meilleur Décorateur 2023 - Paris Events</span>
-                </div>
-                <div className="flex items-center">
-                  <span className="mr-3">📜</span>
-                  <span>Certification Art Floral International</span>
-                </div>
-                <div className="flex items-center">
-                  <span className="mr-3">⭐</span>
-                  <span>5 étoiles - Avis Google</span>
-                </div>
-                <div className="flex items-center">
-                  <span className="mr-3">🌍</span>
-                  <span>Membre de l'Association Française des Décorateurs</span>
-                </div>
-              </div>
-            </div>
           </div>
         </div>
       </div>

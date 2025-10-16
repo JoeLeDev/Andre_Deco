@@ -92,24 +92,6 @@ export default function Testimonials() {
           ))}
         </div>
         
-        <div className="text-center mt-12">
-          <div className="stats-container bg-white rounded-2xl p-8 shadow-xl inline-block">
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-              <div className="stat-item">
-                <div className="text-4xl font-bold text-rose-red mb-2">500+</div>
-                <div className="text-gray-600">Événements réalisés</div>
-              </div>
-              <div className="stat-item">
-                <div className="text-4xl font-bold text-navy-blue mb-2">98%</div>
-                <div className="text-gray-600">Clients satisfaits</div>
-              </div>
-              <div className="stat-item">
-                <div className="text-4xl font-bold text-rose-red mb-2">15</div>
-                <div className="text-gray-600">Années d'expérience</div>
-              </div>
-            </div>
-          </div>
-        </div>
       </div>
     </section>
   )
