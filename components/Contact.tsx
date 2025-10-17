@@ -26,15 +26,15 @@ export default function Contact() {
   }
 
   return (
-    <section id="contact" className="py-20 bg-gradient-contact relative overflow-hidden">
+    <section id="contact" className="pt-20 bg-white relative overflow-hidden">
       <div className="floral-border-top"></div>
       
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
-          <h2 className="section-title text-5xl font-bold mb-4 text-white">
+          <h2 className="section-title text-5xl font-bold mb-4 text-navy-blue">
             💐 Contactez-nous 💐
           </h2>
-          <p className="text-xl text-white opacity-90">
+          <p className="text-xl text-gray-700">
             Parlons de votre événement de rêve
           </p>
         </div>
@@ -168,11 +168,11 @@ export default function Contact() {
       </div>
       
       {/* Footer */}
-      <footer className="mt-20 pt-8 border-t border-white border-opacity-20 text-center text-white">
-        <p className="text-lg">
+      <footer className="mt-20 pt-8 pb-8 text-center bg-pink-200">
+        <p className="text-lg text-navy-blue">
           © 2025 Décoration André - Tous droits réservés 🌸
         </p>
-        <p className="mt-2 opacity-75">
+        <p className="mt-2 text-gray-700">
           Créé avec passion pour embellir vos moments précieux
         </p>
       </footer>

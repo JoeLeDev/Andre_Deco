@@ -24,9 +24,12 @@ body {
 
 /* ===== HERO SECTION ===== */
 .hero-section {
-  background: linear-gradient(135deg, #1e3a8a 0%, #DC143C 50%, #991b1b 100%);
+  /*background: linear-gradient(135deg, #1e3a8a 0%, #DC143C 50%, #991b1b 100%);*/
+  background: url('https://plus.unsplash.com/premium_photo-1673897888993-a1db844c2ca1?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=687') no-repeat center center fixed;
+  background-size: cover;
   position: relative;
 }
+
 
 .floral-bg {
   background-image: 
@@ -113,15 +116,15 @@ body {
 
 /* CTA Button */
 .cta-button {
-  background: linear-gradient(135deg, var(--rose-red), #991b1b);
-  color: white;
-  border: 3px solid white;
+  background: rgba(0, 0, 0, 0.5);
+  color: #fff;
+  border: 3px solid #fff;
   box-shadow: 0 10px 30px rgba(220, 20, 60, 0.4);
 }
 
 .cta-button:hover {
   box-shadow: 0 15px 40px rgba(220, 20, 60, 0.6);
-  background: linear-gradient(135deg, #991b1b, var(--rose-red));
+  background: rgba(0, 0, 0, 0.9);
 }
 
 .cta-button-secondary {
@@ -320,7 +323,7 @@ body {
 
 /* ===== CONTACT SECTION ===== */
 .bg-gradient-contact {
-  background: linear-gradient(135deg, #1e3a8a 0%, #DC143C 50%, #7c2d12 100%);
+  background: #fff;
   position: relative;
 }
 
@@ -362,13 +365,21 @@ body {
 }
 
 .info-card {
-  background: rgba(255, 255, 255, 0.15);
-  border: 2px solid rgba(255, 255, 255, 0.3);
+  background: #fce7f3;
+  border: none;
   transition: all 0.3s ease;
 }
 
+.info-card h3 {
+  color: #1e3a8a;
+}
+
+.info-card p {
+  color: #374151;
+}
+
 .info-card:hover {
-  background: rgba(255, 255, 255, 0.25);
+  background: #fce7f3;
   transform: translateY(-5px);
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
 }
