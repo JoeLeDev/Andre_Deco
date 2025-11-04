@@ -30,7 +30,7 @@ export default function Navigation() {
         <div className="flex justify-between items-center h-20">
           <div className="flex items-center">
             <span className={`text-2xl font-bold floral-text ${scrolled ? 'text-rose-red' : 'text-white'}`}>
-              🌸 Décoration André
+              🌸 Création Andrée
             </span>
           </div>
           

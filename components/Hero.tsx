@@ -13,13 +13,13 @@ export default function Hero() {
       
       <div className="relative z-10 text-center text-white px-4">
         <h1 className="hero-title text-6xl md:text-8xl font-bold mb-6 animate-fade-in">
-          Décoration André
+          Création Andrée
         </h1>
         <p className="text-2xl md:text-3xl mb-8 animate-slide-up floral-subtitle">
           🌹 Créons ensemble des moments inoubliables 🌹
         </p>
         <p className="text-xl md:text-2xl mb-12 max-w-3xl mx-auto animate-slide-up-delay">
-          Décoration d'événements sur mesure pour vos mariages, anniversaires et célébrations spéciales
+          Création d'événements sur mesure pour vos mariages, anniversaires et célébrations spéciales
         </p>
         <button 
           onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}

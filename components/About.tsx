@@ -6,7 +6,7 @@ export default function About() {
       <div className="floral-decoration"></div>
       <div className="text-center mb-12">
               <h2 className="section-title text-center text-5xl font-bold mb-4">
-                🌸 À Propos d'André 🌸
+                🌸 À Propos 🌸
               </h2>
           </div>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -37,8 +37,8 @@ export default function About() {
             
             <div className="space-y-4 text-gray-700">
               <p>
-                Mon nom est André, et depuis plus de 15 ans, je transforme vos événements en moments inoubliables. 
-                Ma passion pour la décoration florale et l'attention aux détails m'ont permis de créer des 
+                Mon nom est Andrée, et depuis plus de 15 ans, je transforme vos événements en moments inoubliables. 
+                Ma passion pour la création d'événements et la décoration florale et l'attention aux détails m'ont permis de créer des 
                 ambiances uniques pour plus de 500 événements.
               </p>
               
@@ -49,7 +49,7 @@ export default function About() {
               </p>
               
               <p>
-                Mon équipe et moi-même nous engageons à créer des décors qui reflètent votre personnalité 
+                Mon équipe et moi-même nous engageons à créer des événements qui reflètent votre personnalité 
                 et vos valeurs, en utilisant les plus beaux matériaux et les techniques les plus raffinées.
               </p>
             </div>
