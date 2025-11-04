@@ -1,6 +1,6 @@
 # 🌸 Décoration André - Site Web
 
-Site web moderne et élégant pour une entreprise de décoration d'événements, avec un design floral dans les tons bleu et rouge.
+Site web moderne et élégant pour une entreprise de création d'événements, avec un design floral dans les tons bleu et rouge.
 
 ## ✨ Fonctionnalités
 

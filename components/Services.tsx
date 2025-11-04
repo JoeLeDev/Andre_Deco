@@ -71,7 +71,7 @@ export default function Services() {
             🌸 Nos Services 🌸
           </h2>
           <p className="text-xl text-gray-700 max-w-2xl mx-auto">
-            Des décorations uniques pour chaque type d'événement
+            Des créations uniques pour chaque type d'événement
           </p>
         </div>
         
@@ -84,7 +84,7 @@ export default function Services() {
               <div className="absolute inset-0">
                 <img 
                   src={service.image} 
-                  alt={`Décoration ${service.title.toLowerCase()} par Décoration André`}
+                  alt={`Création ${service.title.toLowerCase()} par Création Andrée`}
                   className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
                 />
                 <div className="absolute inset-0 bg-gradient-overlay"></div>
