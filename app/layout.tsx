@@ -2,21 +2,21 @@ import type { Metadata } from 'next'
 import './globals.css'
 
 export const metadata: Metadata = {
-  title: 'Décoration André - Événements Inoubliables | Décorateur Paris',
-  description: 'Décoration d\'événements sur mesure pour vos mariages, anniversaires et célébrations. André, décorateur professionnel à Paris avec 15 ans d\'expérience. Devis gratuit.',
+  title: 'Création Andrée - Événements Inoubliables | Créatrice Paris',
+  description: 'Création d\'événements sur mesure pour vos mariages, anniversaires et célébrations. Andrée, créatrice professionnel à Paris avec 15 ans d\'expérience. Devis gratuit.',
   keywords: 'décoration événement, mariage, anniversaire, baby shower, décorateur Paris, fleurs, événementiel',
-  authors: [{ name: 'Décoration André' }],
+  authors: [{ name: 'Création Andrée' }],
   openGraph: {
-    title: 'Décoration André - Événements Inoubliables',
+    title: 'Création Andrée - Événements Inoubliables',
     description: 'Décoration d\'événements sur mesure pour vos mariages, anniversaires et célébrations',
     type: 'website',
     locale: 'fr_FR',
-    siteName: 'Décoration André',
+    siteName: 'Création Andrée',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Décoration André - Événements Inoubliables',
-    description: 'Décoration d\'événements sur mesure pour vos mariages, anniversaires et célébrations',
+    title: 'Création Andrée - Événements Inoubliables',
+    description: 'Création d\'événements sur mesure pour vos mariages, anniversaires et célébrations',
   },
   robots: {
     index: true,
